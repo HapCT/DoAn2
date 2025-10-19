@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="../css/style_admin.css">
+    <link rel="stylesheet" href="../font/themify-icons-font/themify-icons/themify-icons.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body{
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+        #Admin{
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div id="Admin">
+        <div id="header" class="admin">
+            <div id="header-left">
+                <p  class = "tx-white mg-5px">Admin</p>
+            </div>
+            <div id="header-right">
+                <label class="f13px">Admin</label>
+                <button id="Logout"><a href="index.html" style="text-decoration: none; color: white;">Đăng xuất</a></button>
+
+            </div>
+        </div>
+        <div id="left">
+            <ul id="list-manage">
+                <button><li>Quản lý bạn đọc </li></button>
+                <button><li>Quản lý sách </li></button>
+                <button><li>Quản lý cho thuê </li></button>
+                <button><li>Quản lý đặt chỗ</li></button>
+            </ul>
+        </div>
+        <div id="right">
+            <div id="content">Chọn menu bên trái để xem nội dung</div>
+        </div>
+    </div>
+</body>
+</html>

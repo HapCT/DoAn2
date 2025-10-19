@@ -1,0 +1,194 @@
+.w-3{
+    width: 333px;
+    float: left;
+    height: 100%;
+}
+#content{
+    width: 80%;
+    height: auto;
+    margin-top: 10px;
+
+}
+#container_content{
+    width: 100%;
+    height: auto;
+    margin-left:295px;
+    border-radius: 10px;
+    
+}
+#content_left{
+    width: 20%;
+    height: 515px;
+    float: left;
+    border-radius: 10px;
+    box-sizing: border-box;   
+    font-weight: bold;
+    line-height: 12px; 
+    word-spacing: 2px;
+    
+}
+#list-phone{
+    list-style: none;
+    font-size: 13px;  
+    position: relative;
+    cursor: pointer; 
+    border-radius: 10px;
+    z-index: 99999999999999999999999;
+}
+#list-phone li{
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+#list-phone li:hover{
+    background: #f2f2f3;
+    border-radius: 10px;
+}
+.ti-angle-right{
+    font-size: 10px;
+    position: absolute;
+    right: 2px;
+}
+.list-con {
+    padding: 10px
+}
+.sub-phone{
+    background-color: #fff;
+    width: 999px;
+    height: 515px;
+    position: absolute;
+    top:0;
+    left: 300px;
+    overflow-y: auto;
+    cursor:auto;
+    display: none;
+    border-radius: 10px;
+    
+}
+.sub-phone-left-cost .items{
+    width: 120px;
+    height: 30px;
+    font-weight: lighter;
+    
+}
+.list-con:hover .sub-phone{
+    display: block;
+    animation: animationSubPhone 0.5s;
+}
+@keyframes animationSubPhone {
+    from {
+        opacity: 0;
+        left: 270px;
+    }
+    to {
+        opacity: 1;
+        left: 300px;
+    }
+}
+.items{
+    width: 80px;
+    height: 30px;
+    float: left;
+    text-align: center;
+    list-style: none;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: none;
+    text-transform: uppercase;
+}
+
+.sub-phone-left p,
+.sub-phone-right p,
+.sub-phone-center p{
+    font-size: 16px;
+    padding: 10px;
+    font-weight: 550;
+    
+}
+.sub-phone-right{
+    
+}
+.sub-phone-center{
+    
+}
+
+#content_right{
+    height: 520px;
+    float: left;
+    margin-left: 10px;
+}
+
+#content #banner{
+    width: 967px;
+    height: 375px;
+    border-radius: 10px;
+    position: relative;
+}
+#content #banner img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px; 
+}
+#content #banner i{
+    position: absolute;
+    top: 50%;   
+    font-size: 15px;
+    color: white;
+    background: #00000063;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#content #banner .ti-angle-right{
+    top: 185px;  
+    right: 5px;
+    display: none;
+}
+#content #banner .ti-angle-left{
+    top: 185px;
+    left: 5px;
+    display: none;
+}
+#content #banner:hover .ti-angle-right,
+#content #banner:hover .ti-angle-left{
+    display: block;
+    animation: animationBanner 0.5s;
+}
+@keyframes animationBanner {
+    from {
+        opacity: 0;
+        
+    }
+    to {
+        opacity: 1;
+        
+    }
+}
+#ad{
+    height: 90px;
+    width: 999px;
+    margin-top: 50px;
+    box-sizing: border-box;
+    text-align: center;
+}
+#ad img{
+    width: 90%;
+    height: 100%;
+    border-radius: 10px;
+}
+#ad-bottom{
+    width: 1280px;
+    height: 90px;
+    margin-top: 10px;
+    margin-left: 5px;
+    border-radius: 10px;
+    background-color: #00000063;
+    position: absolute;
+    top: 640px
+}
+#ad-bottom img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
